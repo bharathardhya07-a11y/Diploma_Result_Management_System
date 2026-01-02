@@ -1,0 +1,22 @@
+ 
+====================================================================================
+DIPLOMA SEMESTER RESULT
+=================================================================================== 
+REGISTER NUMBER   : 204CS25701
+STUDENT NAME      : BHARATH A M
+SEMESTER          : 3RD SEMESTER
+BRANCH            :  COMPUTER SCIENCE ENGINEERING
+COLLEGE           : MEI POLYTECHNIC BANGALORE
+----------------------------------------------------------------------------------------------
+SUBJECT NAME           CREDITS_EARNED    IA_MARKS    SEE_MARKS    GRADE_POINTS    CREDIT_POINTS
+PYTHON PROGRAMMING       : 6              60             40             10             60             
+DBMS                     : 6              60             40             10             60             
+COMPUTER NETWORKING      : 6              60             40             10             60             
+COMPUTER HARDWARE        : 6              60             40             10             60             
+KANNADA                  : 2              50             50             10             20             
+
+
+=========================================================================================
+SGPA           : 10.0
+
+=========================================================================================

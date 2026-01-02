@@ -1,0 +1,21 @@
+ 
+====================================================================================
+DIPLOMA SEMESTER RESULT
+=================================================================================== 
+REGISTER NUMBER   : 204CS25702
+STUDENT NAME      : VENKATESH L
+SEMESTER          : 3RD SEMESTER
+BRANCH            :  COMPUTER SCIENCE ENGINEERING
+COLLEGE           : MEI POLYTECHNIC BANGALORE
+
+Subject-wise Marks: 
+Python Programming        : 90
+DBMS                      : 90
+Computer Networking       : 90
+Computer Hardware         : 90
+------------------------------------------------------------------------------------
+Total marks         : 360
+Percentage          :  90.00
+Result/grade        : Distinction
+======================================================================================================
+ 
